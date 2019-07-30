@@ -1,6 +1,6 @@
-Product Board: https://miro.com/app/board/o9J_kxZ9Jzc=/
-# Wireframes:
-  https://www.figma.com/file/0RzpfIUldDmI5wFYE5MEwy/SoHa?node-id=0%3A1
+# Product Design
+* Scrum Board: https://miro.com/app/board/o9J_kxZ9Jzc=/
+* Wireframes: https://www.figma.com/file/0RzpfIUldDmI5wFYE5MEwy/SoHa?node-id=0%3A1
 # Technology resources:
 * Draggable:
   * [Creating Animated Sortable Lists with Vue.js & Sortable.js](https://www.youtube.com/watch?v=EXHO_Yu8G00&t=341s)
